@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Products - La Chiq Spa | Beauty, Fashion & Accessories</title>
+    <meta name="description" content="Shop our exclusive collection of luxury beauty products, women's fashion, jewelry, and accessories. Premium quality guaranteed.">
+    <link rel="stylesheet" href="products.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </a>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link active">Products</a></li>
+                    <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item">
+                        <a href="booking.html" class="nav-link btn-book">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link btn-login">
+                            <i class="fas fa-user"></i> Client Login
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Products Hero -->
+    <section class="products-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Luxury Products Collection</h1>
+                <p>Discover our curated selection of premium beauty products, La Chiq fashion, and exquisite accessories for the modern woman.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Navigation -->
+    <section class="products-nav">
+        <div class="container">
+            <div class="products-search">
+                <div class="search-box">
+                    <input type="text" placeholder="Search products..." id="products-search">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+
+            <div class="product-categories">
+                <button class="category-btn active" data-category="all">All Products</button>
+                <button class="category-btn" data-category="perfumes">Perfumes</button>
+                <button class="category-btn" data-category="lotions">Lotions & Skincare</button>
+                <button class="category-btn" data-category="shoes">Women's Shoes</button>
+                <button class="category-btn" data-category="clothes">Women's Clothing</button>
+                <button class="category-btn" data-category="jewelry">Jewelry</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-grid-section">
+        <div class="container">
+            <!-- Perfumes Category -->
+            <div class="product-category active" id="perfumes-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <div>
+                        <h2>Luxury Perfumes</h2>
+                        <p>Signature scents that captivate and inspire. Each fragrance tells a unique story.</p>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="perfumes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Eternal Bloom</h3>
+                            <p class="product-description">A floral symphony with notes of jasmine, rose, and sandalwood. La Chiq and timeless.</p>
+                            <div class="product-specs">
+                                <span class="spec">Size: 100ml</span>
+                                <span class="spec">Type: Eau de Parfum</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(128 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh89.99</div>
+                            <div class="original-price">Ksh120.00</div>
+                            <div class="save-badge">Save 25%</div>
+                            <button class="btn-add-to-cart" data-product="Eternal Bloom Perfume" data-price="89.99">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="perfumes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                            <div class="product-badge new">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Midnight Mystique</h3>
+                            <p class="product-description">Dark, sensual blend of amber, vanilla, and oud. Perfect for evening elegance.</p>
+                            <div class="product-specs">
+                                <span class="spec">Size: 50ml</span>
+                                <span class="spec">Type: Eau de Parfum</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(64 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh75.00</div>
+                            <button class="btn-add-to-cart" data-product="Midnight Mystique Perfume" data-price="75.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" data-category="perfumes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-wind"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Citrus Sunshine</h3>
+                            <p class="product-description">Fresh, vibrant blend of bergamot, lemon, and white flowers. Energizing and bright.</p>
+                            <div class="product-specs">
+                                <span class="spec">Size: 75ml</span>
+                                <span class="spec">Type: Eau de Toilette</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(92 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh65.00</div>
+                            <button class="btn-add-to-cart" data-product="Citrus Sunshine Perfume" data-price="65.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lotions & Skincare Category -->
+            <div class="product-category" id="lotions-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-pump-soap"></i>
+                    </div>
+                    <div>
+                        <h2>Lotions & Skincare</h2>
+                        <p>Premium skincare products to nourish, hydrate, and rejuvenate your skin.</p>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="lotions">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-pump-soap"></i>
+                            </div>
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Hydrating Body Lotion</h3>
+                            <p class="product-description">24-hour moisture with shea butter and vitamin E. Leaves skin silky smooth.</p>
+                            <div class="product-specs">
+                                <span class="spec">Size: 400ml</span>
+                                <span class="spec">Skin Type: All</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(215 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh24.99</div>
+                            <div class="original-price">Ksh32.00</div>
+                            <button class="btn-add-to-cart" data-product="Hydrating Body Lotion" data-price="24.99">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="lotions">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-pump-soap"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Anti-Aging Night Cream</h3>
+                            <p class="product-description">Advanced formula with retinol and hyaluronic acid. Wake up to younger-looking skin.</p>
+                            <div class="product-specs">
+                                <span class="spec">Size: 50ml</span>
+                                <span class="spec">Skin Type: Mature</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(178 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh45.00</div>
+                            <button class="btn-add-to-cart" data-product="Anti-Aging Night Cream" data-price="45.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-card" data-category="lotions">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-pump-soap"></i>
+                            </div>
+                            <div class="product-badge new">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Vitamin C Serum</h3>
+                            <p class="product-description">Brightening serum with 20% vitamin C. Reduces dark spots and evens skin tone.</p>
+                            <div class="product-specs">
+                                <span class="spec">Size: 30ml</span>
+                                <span class="spec">Skin Type: All</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(134 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh38.50</div>
+                            <button class="btn-add-to-cart" data-product="Vitamin C Serum" data-price="38.50">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Women's Shoes Category -->
+            <div class="product-category" id="shoes-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-shoe-prints"></i>
+                    </div>
+                    <div>
+                        <h2>Women's Shoes</h2>
+                        <p>La Chiq footwear combining style, comfort, and sophistication for every occasion.</p>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="shoes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-shoe-prints"></i>
+                            </div>
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Classic High Heels</h3>
+                            <p class="product-description">Timeless black leather heels with comfortable cushioning. Perfect for office or evening.</p>
+                            <div class="product-specs">
+                                <span class="spec">Heel: 3 inches</span>
+                                <span class="spec">Material: Genuine Leather</span>
+                            </div>
+                            <div class="size-selector">
+                                <span class="size-label">Size:</span>
+                                <div class="sizes">
+                                    <span class="size">6</span>
+                                    <span class="size">7</span>
+                                    <span class="size active">8</span>
+                                    <span class="size">9</span>
+                                    <span class="size">10</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(342 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh129.99</div>
+                            <div class="original-price">Ksh180.00</div>
+                            <button class="btn-add-to-cart" data-product="Classic High Heels" data-price="129.99">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="shoes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-shoe-prints"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Designer Sneakers</h3>
+                            <p class="product-description">Fashion-forward sneakers with premium detailing and ultimate comfort technology.</p>
+                            <div class="product-specs">
+                                <span class="spec">Style: Athletic Casual</span>
+                                <span class="spec">Material: Suede & Mesh</span>
+                            </div>
+                            <div class="size-selector">
+                                <span class="size-label">Size:</span>
+                                <div class="sizes">
+                                    <span class="size">5</span>
+                                    <span class="size">6</span>
+                                    <span class="size">7</span>
+                                    <span class="size active">8</span>
+                                    <span class="size">9</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(289 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh89.00</div>
+                            <button class="btn-add-to-cart" data-product="Designer Sneakers" data-price="89.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Women's Clothing Category -->
+            <div class="product-category" id="clothes-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-tshirt"></i>
+                    </div>
+                    <div>
+                        <h2>Women's Clothing</h2>
+                        <p>La Chiq fashion pieces from everyday essentials to special occasion wear.</p>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="clothes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-tshirt"></i>
+                            </div>
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Evening Gown</h3>
+                            <p class="product-description">Stunning floor-length gown with intricate beading and flowing silhouette.</p>
+                            <div class="product-specs">
+                                <span class="spec">Color: Midnight Blue</span>
+                                <span class="spec">Material: Silk Blend</span>
+                            </div>
+                            <div class="size-selector">
+                                <span class="size-label">Size:</span>
+                                <div class="sizes">
+                                    <span class="size">S</span>
+                                    <span class="size">M</span>
+                                    <span class="size active">L</span>
+                                    <span class="size">XL</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(156 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh199.99</div>
+                            <div class="original-price">Ksh280.00</div>
+                            <button class="btn-add-to-cart" data-product="Evening Gown" data-price="199.99">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="clothes">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-tshirt"></i>
+                            </div>
+                            <div class="product-badge new">New</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Designer Jeans</h3>
+                            <p class="product-description">Premium denim with perfect stretch and flattering fit. Classic straight leg.</p>
+                            <div class="product-specs">
+                                <span class="spec">Color: Classic Blue</span>
+                                <span class="spec">Fit: Straight</span>
+                            </div>
+                            <div class="size-selector">
+                                <span class="size-label">Size:</span>
+                                <div class="sizes">
+                                    <span class="size">26</span>
+                                    <span class="size">28</span>
+                                    <span class="size active">30</span>
+                                    <span class="size">32</span>
+                                </div>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                </div>
+                                <span class="rating-count">(203 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh89.00</div>
+                            <button class="btn-add-to-cart" data-product="Designer Jeans" data-price="89.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jewelry Category -->
+            <div class="product-category" id="jewelry-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <div>
+                        <h2>Exquisite Jewelry</h2>
+                        <p>Handcrafted pieces that add sparkle and elegance to any outfit.</p>
+                    </div>
+                </div>
+
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-card" data-category="jewelry">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                            <div class="product-badge">Bestseller</div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Diamond Necklace</h3>
+                            <p class="product-description">La Chiq 18k white gold necklace with brilliant cut diamonds.</p>
+                            <div class="product-specs">
+                                <span class="spec">Material: 18k White Gold</span>
+                                <span class="spec">Stone: Diamonds (0.5ct)</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <span class="rating-count">(178 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh1,299.00</div>
+                            <button class="btn-add-to-cart" data-product="Diamond Necklace" data-price="1299.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-card" data-category="jewelry">
+                        <div class="product-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-gem"></i>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3>Pearl Earrings</h3>
+                            <p class="product-description">Classic freshwater pearl earrings with sterling silver settings.</p>
+                            <div class="product-specs">
+                                <span class="spec">Material: Sterling Silver</span>
+                                <span class="spec">Pearls: Freshwater</span>
+                            </div>
+                            <div class="product-rating">
+                                <div class="stars">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                                <span class="rating-count">(245 reviews)</span>
+                            </div>
+                        </div>
+                        <div class="product-pricing">
+                            <div class="price">Ksh85.00</div>
+                            <button class="btn-add-to-cart" data-product="Pearl Earrings" data-price="85.00">
+                                <i class="fas fa-shopping-cart"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shopping Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <button class="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be added here dynamically -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart"></i>
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total: Ksh<span id="cartTotal">0.00</span></span>
+            </div>
+            <button class="btn-checkout" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- Cart Toggle Button -->
+    <div class="cart-toggle" id="cartToggle">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-count" id="cartCount">0</span>
+    </div>
+
+    <!-- CTA Section -->
+    <section class="products-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Need Help Choosing?</h2>
+                <p>Our beauty experts are here to help you find the perfect products for your needs. Visit us in-store for personalized recommendations.</p>
+                <div class="cta-buttons">
+                    <a href="tel:+15551234567" class="btn btn-primary large">
+                        <i class="fas fa-phone"></i> Call for Advice: (555) 123-4567
+                    </a>
+                    <a href="index.html#contact" class="btn btn-secondary">Visit Our Store</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </div>
+                    <p>Luxury beauty treatments and products in a serene, La Chiq environment. Experience the difference today.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Shop Categories</h4>
+                    <ul>
+                        <li><a href="products.html#perfumes-category">Perfumes</a></li>
+                        <li><a href="products.html#lotions-category">Lotions & Skincare</a></li>
+                        <li><a href="products.html#shoes-category">Women's Shoes</a></li>
+                        <li><a href="products.html#clothes-category">Women's Clothing</a></li>
+                        <li><a href="products.html#jewelry-category">Jewelry</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Lane, Beauty District</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> shop@La Chiqspa.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 9AM-7PM, Sun: 10AM-5PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Chiq Spa. All rights reserved. | Designed with <i class="fas fa-heart"></i> for beauty enthusiasts</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="products.js"></script>
+</body>
+
+</html>

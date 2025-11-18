@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - La Chiq Spa | Schedule Your Beauty Treatment</title>
+    <meta name="description" content="Book your luxury beauty appointment at La Chiq Spa. Schedule nails, facials, eyelash extensions, and eyebrow services with our expert technicians.">
+    <link rel="stylesheet" href="booking.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </a>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item">
+                        <a href="booking.html" class="nav-link btn-book active">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link btn-login">
+                            <i class="fas fa-user"></i> Client Login
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Booking Hero -->
+    <section class="booking-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Book Your Appointment</h1>
+                <p>Schedule your luxury beauty treatment with our expert technicians. Your journey to relaxation starts here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Process -->
+    <section class="booking-process">
+        <div class="container">
+            <div class="process-steps">
+                <div class="step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <span>Service Selection</span>
+                </div>
+                <div class="step" data-step="2">
+                    <div class="step-number">2</div>
+                    <span>Date & Time</span>
+                </div>
+                <div class="step" data-step="3">
+                    <div class="step-number">3</div>
+                    <span>Your Details</span>
+                </div>
+                <div class="step" data-step="4">
+                    <div class="step-number">4</div>
+                    <span>Confirmation</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Content -->
+    <section class="booking-content">
+        <div class="container">
+            <div class="booking-layout">
+                <!-- Booking Form -->
+                <div class="booking-form-section">
+                    <form id="bookingForm" class="booking-form">
+                        <!-- Step 1: Service Selection -->
+                        <div class="form-step active" data-step="1">
+                            <h2>Select Your Service</h2>
+                            <p>Choose from our premium beauty treatments</p>
+
+                            <div class="service-selection">
+                                <div class="service-option">
+                                    <input type="radio" name="service" id="service-manicure" value="Classic Manicure" data-price="25" data-duration="30">
+                                    <label for="service-manicure">
+                                        <div class="service-icon">
+                                            <i class="fas fa-hand-sparkles"></i>
+                                        </div>
+                                        <div class="service-details">
+                                            <h4>Classic Manicure</h4>
+                                            <p>Nail shaping, cuticle care, hand massage, and polish</p>
+                                            <div class="service-meta">
+                                                <span class="price">Ksh25</span>
+                                                <span class="duration">30 min</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-option">
+                                    <input type="radio" name="service" id="service-gel-manicure" value="Gel Manicure" data-price="45" data-duration="45">
+                                    <label for="service-gel-manicure">
+                                        <div class="service-icon">
+                                            <i class="fas fa-hand-sparkles"></i>
+                                        </div>
+                                        <div class="service-details">
+                                            <h4>Gel Manicure</h4>
+                                            <p>Long-lasting chip-resistant gel polish</p>
+                                            <div class="service-meta">
+                                                <span class="price">Ksh45</span>
+                                                <span class="duration">45 min</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-option">
+                                    <input type="radio" name="service" id="service-facial" value="Basic Facial" data-price="75" data-duration="60">
+                                    <label for="service-facial">
+                                        <div class="service-icon">
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                        <div class="service-details">
+                                            <h4>Basic Facial</h4>
+                                            <p>Deep cleansing, exfoliation, and hydration treatment</p>
+                                            <div class="service-meta">
+                                                <span class="price">Ksh75</span>
+                                                <span class="duration">60 min</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-option">
+                                    <input type="radio" name="service" id="service-lashes" value="Classic Lash Extensions" data-price="85" data-duration="90">
+                                    <label for="service-lashes">
+                                        <div class="service-icon">
+                                            <i class="fas fa-eye"></i>
+                                        </div>
+                                        <div class="service-details">
+                                            <h4>Classic Lash Extensions</h4>
+                                            <p>Natural-looking lash extensions</p>
+                                            <div class="service-meta">
+                                                <span class="price">Ksh85</span>
+                                                <span class="duration">90 min</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+
+                                <div class="service-option">
+                                    <input type="radio" name="service" id="service-brows" value="Eyebrow Shaping" data-price="35" data-duration="30">
+                                    <label for="service-brows">
+                                        <div class="service-icon">
+                                            <i class="fas fa-eye-brow"></i>
+                                        </div>
+                                        <div class="service-details">
+                                            <h4>Eyebrow Shaping</h4>
+                                            <p>Professional brow shaping and grooming</p>
+                                            <div class="service-meta">
+                                                <span class="price">Ksh35</span>
+                                                <span class="duration">30 min</span>
+                                            </div>
+                                        </div>
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="form-navigation">
+                                <button type="button" class="btn btn-next" data-next="2">Next: Date & Time</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 2: Date & Time -->
+                        <div class="form-step" data-step="2">
+                            <h2>Select Date & Time</h2>
+                            <p>Choose when you'd like to visit us</p>
+
+                            <div class="datetime-selection">
+                                <div class="date-selection">
+                                    <label for="appointment-date">Select Date</label>
+                                    <input type="text" id="appointment-date" class="date-picker" placeholder="Choose a date" readonly>
+                                </div>
+
+                                <div class="time-selection">
+                                    <label>Available Time Slots</label>
+                                    <div class="time-slots" id="timeSlots">
+                                        <!-- Time slots will be generated by JavaScript -->
+                                        <div class="time-slot disabled">9:00 AM</div>
+                                        <div class="time-slot disabled">9:30 AM</div>
+                                        <div class="time-slot">10:00 AM</div>
+                                        <div class="time-slot">10:30 AM</div>
+                                        <div class="time-slot">11:00 AM</div>
+                                        <div class="time-slot">11:30 AM</div>
+                                        <div class="time-slot">1:00 PM</div>
+                                        <div class="time-slot">1:30 PM</div>
+                                        <div class="time-slot">2:00 PM</div>
+                                        <div class="time-slot">2:30 PM</div>
+                                        <div class="time-slot">3:00 PM</div>
+                                        <div class="time-slot">3:30 PM</div>
+                                        <div class="time-slot">4:00 PM</div>
+                                        <div class="time-slot">4:30 PM</div>
+                                    </div>
+                                </div>
+
+                                <div class="technician-selection">
+                                    <label for="technician">Preferred Technician</label>
+                                    <select id="technician" name="technician">
+                                        <option value="">Any Available Technician</option>
+                                        <option value="Emma Wilson">Emma Wilson (Eyelash Specialist)</option>
+                                        <option value="Sophia Chen">Sophia Chen (Nail Artist)</option>
+                                        <option value="Jessica Lee">Jessica Lee (Facial Expert)</option>
+                                        <option value="Rachel Kim">Rachel Kim (Brow Specialist)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-navigation">
+                                <button type="button" class="btn btn-prev" data-prev="1">Previous</button>
+                                <button type="button" class="btn btn-next" data-next="3">Next: Your Details</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 3: Personal Details -->
+                        <div class="form-step" data-step="3">
+                            <h2>Your Information</h2>
+                            <p>Please provide your contact details</p>
+
+                            <div class="personal-details">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="first-name">First Name *</label>
+                                        <input type="text" id="first-name" name="firstName" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="last-name">Last Name *</label>
+                                        <input type="text" id="last-name" name="lastName" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email">Email Address *</label>
+                                        <input type="email" id="email" name="email" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="phone">Phone Number *</label>
+                                        <input type="tel" id="phone" name="phone" required>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="notes">Special Requests or Notes</label>
+                                    <textarea id="notes" name="notes" rows="4" placeholder="Any special requirements, allergies, or preferences..."></textarea>
+                                </div>
+
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="newsletter" name="newsletter">
+                                    <label for="newsletter">Subscribe to our newsletter for exclusive offers and beauty tips</label>
+                                </div>
+
+                                <div class="form-group checkbox-group">
+                                    <input type="checkbox" id="terms" name="terms" required>
+                                    <label for="terms">I agree to the <a href="#">cancellation policy</a> and <a href="#">terms of service</a> *</label>
+                                </div>
+                            </div>
+
+                            <div class="form-navigation">
+                                <button type="button" class="btn btn-prev" data-prev="2">Previous</button>
+                                <button type="button" class="btn btn-next" data-next="4">Review & Confirm</button>
+                            </div>
+                        </div>
+
+                        <!-- Step 4: Confirmation -->
+                        <div class="form-step" data-step="4">
+                            <h2>Confirm Your Appointment</h2>
+                            <p>Please review your booking details before confirming</p>
+
+                            <div class="booking-summary">
+                                <div class="summary-card">
+                                    <h3>Appointment Details</h3>
+                                    <div class="summary-item">
+                                        <span class="label">Service:</span>
+                                        <span class="value" id="summary-service">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Date & Time:</span>
+                                        <span class="value" id="summary-datetime">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Duration:</span>
+                                        <span class="value" id="summary-duration">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Technician:</span>
+                                        <span class="value" id="summary-technician">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Total:</span>
+                                        <span class="value price" id="summary-price">-</span>
+                                    </div>
+                                </div>
+
+                                <div class="summary-card">
+                                    <h3>Your Information</h3>
+                                    <div class="summary-item">
+                                        <span class="label">Name:</span>
+                                        <span class="value" id="summary-name">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Email:</span>
+                                        <span class="value" id="summary-email">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Phone:</span>
+                                        <span class="value" id="summary-phone">-</span>
+                                    </div>
+                                    <div class="summary-item">
+                                        <span class="label">Special Requests:</span>
+                                        <span class="value" id="summary-notes">None</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-navigation">
+                                <button type="button" class="btn btn-prev" data-prev="3">Previous</button>
+                                <button type="submit" class="btn btn-confirm">Confirm Booking</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Existing Bookings Sidebar -->
+                <div class="bookings-sidebar">
+                    <div class="sidebar-header">
+                        <h3>Your Bookings</h3>
+                        <button class="btn-refresh" id="refreshBookings">
+                            <i class="fas fa-sync-alt"></i>
+                        </button>
+                    </div>
+
+                    <div class="bookings-list" id="bookingsList">
+                        <!-- Bookings will be loaded here dynamically -->
+                        <div class="empty-bookings">
+                            <i class="fas fa-calendar-plus"></i>
+                            <p>No upcoming appointments</p>
+                            <span>Book your first appointment to get started!</span>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-footer">
+                        <p>Need to make changes?</p>
+                        <small>You can reschedule or cancel appointments up to 24 hours in advance.</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Modal -->
+    <div id="bookingModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Booking Confirmed!</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="confirmation-message">
+                    <div class="confirmation-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h4>Thank you for your booking!</h4>
+                    <p>Your appointment has been successfully scheduled. You will receive a confirmation email shortly.</p>
+
+                    <div class="confirmation-details">
+                        <div class="detail-item">
+                            <strong>Appointment ID:</strong>
+                            <span id="modal-appointment-id">-</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Date & Time:</strong>
+                            <span id="modal-datetime">-</span>
+                        </div>
+                        <div class="detail-item">
+                            <strong>Service:</strong>
+                            <span id="modal-service">-</span>
+                        </div>
+                    </div>
+
+                    <div class="confirmation-actions">
+                        <button class="btn btn-primary" id="addToCalendar">
+                            <i class="fas fa-calendar-plus"></i> Add to Calendar
+                        </button>
+                        <button class="btn btn-secondary" id="bookAnother">
+                            <i class="fas fa-plus"></i> Book Another Service
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </div>
+                    <p>Luxury beauty treatments in a serene, La Chiq environment. Experience the difference today.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#nails-category">Nail Care</a></li>
+                        <li><a href="services.html#facials-category">Facial Treatments</a></li>
+                        <li><a href="services.html#eyelashes-category">Eyelash Services</a></li>
+                        <li><a href="services.html#eyebrows-category">Eyebrow Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Lane, Beauty District</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> bookings@La Chiqspa.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 9AM-7PM, Sun: 10AM-5PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Chiq Spa. All rights reserved. | Designed with <i class="fas fa-heart"></i> for beauty enthusiasts</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="booking.js"></script>
+</body>
+
+</html>

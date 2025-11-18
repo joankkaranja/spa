@@ -1,0 +1,251 @@
+  /* CSS Variables for Color Scheme */
+  
+   :root {
+      --soft-sage: #8A9B8C;
+      --cream-white: #F8F6F2;
+      --warm-taupe: #D4C8BE;
+      --deep-charcoal: #2C2C2C;
+      --soft-gold: #C8A97E;
+      --blush-pink: #E8D5D2;
+  }
+  
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+      background-color: var(--cream-white);
+      color: var(--deep-charcoal);
+      line-height: 1.6;
+  }
+  
+  .container1 {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 5px;
+  }
+  
+  .header1 {
+      background-color: var(--soft-sage);
+      padding: 0.1rem 0;
+      text-align: center;
+      color: var(--cream-white);
+  }
+  
+  .header1 h1 {
+      font-size: 1.2rem;
+      margin-bottom: 0.5rem;
+      font-weight: 300;
+  }
+  
+  .header1 p {
+      font-size: 1rem;
+      max-width: 600px;
+      margin: 0 auto;
+  }
+  
+  .contact-section {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 3rem;
+      padding: 4rem 0;
+  }
+  
+  .contact-info {
+      flex: 1;
+      min-width: 300px;
+      background-color: white;
+      padding: 2.5rem;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .contact-info h2 {
+      color: var(--soft-sage);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      font-size: 1.8rem;
+  }
+  
+  .contact-details {
+      margin-bottom: 2rem;
+  }
+  
+  .contact-item {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 1.5rem;
+  }
+  
+  .contact-icon {
+      background-color: var(--soft-sage);
+      color: white;
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-right: 1rem;
+      flex-shrink: 0;
+  }
+  
+  .contact-text h3 {
+      font-size: 1.1rem;
+      margin-bottom: 0.3rem;
+      color: var(--deep-charcoal);
+  }
+  
+  .contact-text p {
+      color: #666;
+  }
+  
+  .whatsapp-section {
+      background-color: var(--warm-taupe);
+      padding: 1.5rem;
+      border-radius: 8px;
+      text-align: center;
+      margin-top: 1.5rem;
+  }
+  
+  .whatsapp-section h3 {
+      color: var(--deep-charcoal);
+      margin-bottom: 1rem;
+      font-weight: 500;
+  }
+  
+  .whatsapp-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background-color: #25D366;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(37, 211, 102, 0.3);
+  }
+  
+  .whatsapp-btn:hover {
+      background-color: #128C7E;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 15px rgba(37, 211, 102, 0.4);
+  }
+  
+  .whatsapp-icon {
+      margin-right: 10px;
+      font-size: 1.2rem;
+  }
+  
+  .contact-form {
+      flex: 1;
+      min-width: 300px;
+      background-color: white;
+      padding: 2.5rem;
+      border-radius: 8px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  }
+  
+  .contact-form h2 {
+      color: var(--soft-sage);
+      margin-bottom: 1.5rem;
+      font-weight: 400;
+      font-size: 1.8rem;
+  }
+  
+  .form-group {
+      margin-bottom: 1.5rem;
+  }
+  
+  label {
+      display: block;
+      margin-bottom: 0.5rem;
+      color: var(--deep-charcoal);
+      font-weight: 500;
+  }
+  
+  input,
+  textarea,
+  select {
+      width: 100%;
+      padding: 12px 15px;
+      border: 1px solid var(--warm-taupe);
+      border-radius: 4px;
+      font-size: 1rem;
+      transition: border 0.3s ease;
+  }
+  
+  input:focus,
+  textarea:focus,
+  select:focus {
+      outline: none;
+      border-color: var(--soft-sage);
+  }
+  
+  textarea {
+      min-height: 120px;
+      resize: vertical;
+  }
+  
+  .submit-btn {
+      background-color: var(--soft-sage);
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 4px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      width: 100%;
+      font-weight: 500;
+  }
+  
+  .submit-btn:hover {
+      background-color: var(--soft-gold);
+  }
+  
+  footer {
+      background-color: var(--deep-charcoal);
+      color: var(--cream-white);
+      text-align: center;
+      padding: 2rem 0;
+      margin-top: 2rem;
+  }
+  
+  .footer-content {
+      max-width: 600px;
+      margin: 0 auto;
+  }
+  
+  .social-links {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-top: 1rem;
+  }
+  
+  .social-link {
+      color: var(--cream-white);
+      font-size: 1.2rem;
+      transition: color 0.3s ease;
+  }
+  
+  .social-link:hover {
+      color: var(--soft-gold);
+  }
+  
+  @media (max-width: 768px) {
+      .contact-section {
+          flex-direction: column;
+          gap: 2rem;
+      }
+      .contact-info,
+      .contact-form {
+          padding: 1.5rem;
+      }
+  }

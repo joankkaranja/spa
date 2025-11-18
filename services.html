@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services - La Chiq Spa | Nails, Facials, Eyelashes & Eyebrows</title>
+    <meta name="description" content="Explore our complete range of luxury beauty services. Nail care, facial treatments, eyelash extensions, and eyebrow services with detailed pricing.">
+    <link rel="stylesheet" href="services.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </a>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link active">Services</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item">
+                        <a href="booking.html" class="nav-link btn-book">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link btn-login">
+                            <i class="fas fa-user"></i> Client Login
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Services Hero -->
+    <section class="services-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Our Luxury Services</h1>
+                <p>Indulge in our comprehensive range of premium beauty treatments, each designed to enhance your natural beauty and provide ultimate relaxation.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Navigation -->
+    <section class="services-nav">
+        <div class="container">
+            <div class="service-categories">
+                <button class="category-btn active" data-category="all">All Services</button>
+                <button class="category-btn" data-category="nails">Nail Care</button>
+                <button class="category-btn" data-category="facials">Facial Treatments</button>
+                <button class="category-btn" data-category="eyelashes">Eyelash Services</button>
+                <button class="category-btn" data-category="eyebrows">Eyebrow Services</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Grid -->
+    <section class="services-details">
+        <div class="container">
+            <!-- Nail Services -->
+            <div class="service-category active" id="nails-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-hand-sparkles"></i>
+                    </div>
+                    <div>
+                        <h2>Nail Care Services</h2>
+                        <p>Luxurious manicures and pedicures using premium products</p>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Classic Manicure</h3>
+                            <p class="service-description">A traditional manicure with nail shaping, cuticle care, hand massage, and polish application.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Nail shaping & cuticle care</li>
+                                <li><i class="fas fa-check"></i> Soothing hand massage</li>
+                                <li><i class="fas fa-check"></i> Premium polish application</li>
+                                <li><i class="fas fa-check"></i> 30-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh25</div>
+                            <div class="duration">30 min</div>
+                            <button class="btn-book-service" data-service="Classic Manicure" data-price="25">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Gel Manicure</h3>
+                            <p class="service-description">Long-lasting gel polish that stays chip-free for up to 3 weeks with a brilliant shine.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Chip-resistant finish</li>
+                                <li><i class="fas fa-check"></i> Lasts up to 3 weeks</li>
+                                <li><i class="fas fa-check"></i> High-gloss shine</li>
+                                <li><i class="fas fa-check"></i> 45-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh45</div>
+                            <div class="duration">45 min</div>
+                            <button class="btn-book-service" data-service="Gel Manicure" data-price="45">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Spa Pedicure</h3>
+                            <p class="service-description">Ultimate foot care with exfoliation, massage, and luxury moisturizing treatment.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Foot soak & exfoliation</li>
+                                <li><i class="fas fa-check"></i> Lower leg massage</li>
+                                <li><i class="fas fa-check"></i> Callus treatment</li>
+                                <li><i class="fas fa-check"></i> 60-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh55</div>
+                            <div class="duration">60 min</div>
+                            <button class="btn-book-service" data-service="Spa Pedicure" data-price="55">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Nail Art Design</h3>
+                            <p class="service-description">Custom nail art designs to express your unique style and personality.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Custom design consultation</li>
+                                <li><i class="fas fa-check"></i> Premium art materials</li>
+                                <li><i class="fas fa-check"></i> Sealed for durability</li>
+                                <li><i class="fas fa-check"></i> 30-60 minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh15+</div>
+                            <div class="duration">30-60 min</div>
+                            <button class="btn-book-service" data-service="Nail Art Design" data-price="15">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Facial Services -->
+            <div class="service-category" id="facials-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div>
+                        <h2>Facial Treatments</h2>
+                        <p>Rejuvenating facials for radiant, healthy-looking skin</p>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Basic Facial</h3>
+                            <p class="service-description">A classic facial treatment that cleanses, exfoliates, and hydrates your skin.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Deep cleansing</li>
+                                <li><i class="fas fa-check"></i> Gentle exfoliation</li>
+                                <li><i class="fas fa-check"></i> Custom mask</li>
+                                <li><i class="fas fa-check"></i> 60-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh75</div>
+                            <div class="duration">60 min</div>
+                            <button class="btn-book-service" data-service="Basic Facial" data-price="75">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Anti-Aging Facial</h3>
+                            <p class="service-description">Targeted treatment to reduce fine lines and improve skin elasticity.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Collagen boosting</li>
+                                <li><i class="fas fa-check"></i> Fine line reduction</li>
+                                <li><i class="fas fa-check"></i> Firming massage</li>
+                                <li><i class="fas fa-check"></i> 90-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh120</div>
+                            <div class="duration">90 min</div>
+                            <button class="btn-book-service" data-service="Anti-Aging Facial" data-price="120">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Hydrating Facial</h3>
+                            <p class="service-description">Intense hydration treatment for dry or dehydrated skin.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Deep hydration</li>
+                                <li><i class="fas fa-check"></i> Moisture barrier repair</li>
+                                <li><i class="fas fa-check"></i> Plumping effect</li>
+                                <li><i class="fas fa-check"></i> 75-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh95</div>
+                            <div class="duration">75 min</div>
+                            <button class="btn-book-service" data-service="Hydrating Facial" data-price="95">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eyelash Services -->
+            <div class="service-category" id="eyelashes-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <div>
+                        <h2>Eyelash Services</h2>
+                        <p>Enhance your natural beauty with professional lash treatments</p>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Classic Lash Extensions</h3>
+                            <p class="service-description">Single synthetic lash applied to each natural lash for a natural, enhanced look.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Natural-looking enhancement</li>
+                                <li><i class="fas fa-check"></i> Lasts 3-4 weeks</li>
+                                <li><i class="fas fa-check"></i> Custom length & curl</li>
+                                <li><i class="fas fa-check"></i> 90-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh85</div>
+                            <div class="duration">90 min</div>
+                            <button class="btn-book-service" data-service="Classic Lash Extensions" data-price="85">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Volume Lash Extensions</h3>
+                            <p class="service-description">Multiple lightweight lashes applied to each natural lash for a full, dramatic effect.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Dramatic, full look</li>
+                                <li><i class="fas fa-check"></i> Lightweight fans</li>
+                                <li><i class="fas fa-check"></i> Customizable density</li>
+                                <li><i class="fas fa-check"></i> 120-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh120</div>
+                            <div class="duration">120 min</div>
+                            <button class="btn-book-service" data-service="Volume Lash Extensions" data-price="120">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Lash Lift & Tint</h3>
+                            <p class="service-description">Lift and tint your natural lashes for a curled, defined look without extensions.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Enhances natural lashes</li>
+                                <li><i class="fas fa-check"></i> Lasts 6-8 weeks</li>
+                                <li><i class="fas fa-check"></i> No extensions needed</li>
+                                <li><i class="fas fa-check"></i> 60-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh65</div>
+                            <div class="duration">60 min</div>
+                            <button class="btn-book-service" data-service="Lash Lift & Tint" data-price="65">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Eyebrow Services -->
+            <div class="service-category" id="eyebrows-category">
+                <div class="category-header">
+                    <div class="category-icon">
+                        <i class="fas fa-eye-brow"></i>
+                    </div>
+                    <div>
+                        <h2>Eyebrow Services</h2>
+                        <p>Perfectly shaped and defined eyebrows to frame your face</p>
+                    </div>
+                </div>
+
+                <div class="services-grid">
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Eyebrow Shaping</h3>
+                            <p class="service-description">Professional brow shaping to enhance your natural arch and facial features.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Custom shape design</li>
+                                <li><i class="fas fa-check"></i> Waxing or threading</li>
+                                <li><i class="fas fa-check"></i> Tweezing for precision</li>
+                                <li><i class="fas fa-check"></i> 30-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh35</div>
+                            <div class="duration">30 min</div>
+                            <button class="btn-book-service" data-service="Eyebrow Shaping" data-price="35">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Henna Brows</h3>
+                            <p class="service-description">Semi-permanent brow tint that stains the skin for a filled-in, defined look.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Lasts 2-4 weeks</li>
+                                <li><i class="fas fa-check"></i> Natural plant-based dye</li>
+                                <li><i class="fas fa-check"></i> Fills sparse areas</li>
+                                <li><i class="fas fa-check"></i> 45-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh50</div>
+                            <div class="duration">45 min</div>
+                            <button class="btn-book-service" data-service="Henna Brows" data-price="50">Book Now</button>
+                        </div>
+                    </div>
+
+                    <div class="service-detail-card">
+                        <div class="service-info">
+                            <h3>Brow Lamination</h3>
+                            <p class="service-description">Brow lamination creates the illusion of fuller, perfectly brushed-up brows.</p>
+                            <ul class="service-benefits">
+                                <li><i class="fas fa-check"></i> Creates fuller appearance</li>
+                                <li><i class="fas fa-check"></i> Lasts 6-8 weeks</li>
+                                <li><i class="fas fa-check"></i> Easy daily maintenance</li>
+                                <li><i class="fas fa-check"></i> 60-minute treatment</li>
+                            </ul>
+                        </div>
+                        <div class="service-pricing">
+                            <div class="price">Ksh75</div>
+                            <div class="duration">60 min</div>
+                            <button class="btn-book-service" data-service="Brow Lamination" data-price="75">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="services-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to Book Your Service?</h2>
+                <p>Our expert technicians are ready to provide you with an exceptional experience. Book your appointment today!</p>
+                <div class="cta-buttons">
+                    <a href="booking.html" class="btn btn-primary large">Book Appointment</a>
+                    <a href="tel:+15551234567" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Call to Book: (555) 123-4567
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </div>
+                    <p>Luxury beauty treatments in a serene, La Chiq environment. Experience the difference today.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="index.html#about">About Us</a></li>
+                        <li><a href="index.html#testimonials">Testimonials</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html#nails-category">Nail Care</a></li>
+                        <li><a href="services.html#facials-category">Facial Treatments</a></li>
+                        <li><a href="services.html#eyelashes-category">Eyelash Services</a></li>
+                        <li><a href="services.html#eyebrows-category">Eyebrow Services</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt"></i> 123 Luxury Lane, Beauty District</p>
+                        <p><i class="fas fa-phone"></i> (555) 123-4567</p>
+                        <p><i class="fas fa-envelope"></i> info@La Chiqspa.com</p>
+                        <p><i class="fas fa-clock"></i> Mon-Sat: 9AM-7PM, Sun: 10AM-5PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 La Chiq Spa. All rights reserved. | Designed with <i class="fas fa-heart"></i> for beauty enthusiasts</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="services.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Chiq Spa - Technician Dashboard</title>
+    <link rel="stylesheet" href="technician-style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Technician Authentication Check -->
+    <script>
+        function checkTechnicianAuth() {
+            try {
+                const techSession = JSON.parse(
+                    sessionStorage.getItem('La ChiqSpaTechnicianSession') ||
+                    localStorage.getItem('La ChiqSpaTechnicianSession') ||
+                    'null'
+                );
+
+                if (!techSession || !techSession.isTechnician) {
+                    window.location.href = 'technician-login.html';
+                    return false;
+                }
+                return true;
+            } catch (error) {
+                console.error('Error checking technician auth:', error);
+                window.location.href = 'technician-login.html';
+                return false;
+            }
+        }
+
+        if (!checkTechnicianAuth()) {
+            throw new Error('Technician authentication required');
+        }
+    </script>
+
+    <div class="dashboard-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <div class="logo">
+                <i class="fas fa-spa"></i>
+                <span>La Chiq Spa</span>
+            </div>
+
+            <nav class="sidebar-nav">
+                <a href="#" class="nav-item active" data-page="schedule">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>My Schedule</span>
+                </a>
+                <a href="#" class="nav-item" data-page="clients">
+                    <i class="fas fa-user-friends"></i>
+                    <span>My Clients</span>
+                </a>
+                <a href="#" class="nav-item" data-page="profile">
+                    <i class="fas fa-user-cog"></i>
+                    <span>My Profile</span>
+                </a>
+            </nav>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Header -->
+            <header class="header">
+                <div class="welcome">
+                    <h1 id="page-title">Technician Dashboard</h1>
+                    <p class="date-display" id="currentDate">Loading date...</p>
+                </div>
+                <div class="user-menu">
+                    <div class="user-info">
+                        <span id="tech-name">Technician</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="user-dropdown" id="userDropdown">
+                        <div class="dropdown-item" onclick="technicianLogout()">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- My Schedule Page -->
+            <div class="page-content active" id="schedule-page">
+                <div class="page-header">
+                    <h2>Today's Appointments</h2>
+                    <div class="header-actions">
+                        <input type="date" id="schedule-date" class="filter-select">
+                    </div>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number" id="today-count">0</div>
+                        <div class="stat-label">Appointments Today</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="completed-count">0</div>
+                        <div class="stat-label">Completed Today</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number" id="pending-count">0</div>
+                        <div class="stat-label">Pending</div>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="appointments-list" id="tech-appointments">
+                        <!-- Appointments will be loaded here -->
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Clients Page -->
+            <div class="page-content" id="clients-page">
+                <div class="page-header">
+                    <h2>My Clients</h2>
+                    <div class="search-box">
+                        <input type="text" placeholder="Search clients..." id="client-search">
+                        <i class="fas fa-search"></i>
+                    </div>
+                </div>
+
+                <div class="section">
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Client Name</th>
+                                    <th>Last Service</th>
+                                    <th>Next Appointment</th>
+                                    <th>Contact</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tech-clients-table">
+                                <!-- Clients will be loaded here -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- My Profile Page -->
+            <div class="page-content" id="profile-page">
+                <div class="page-header">
+                    <h2>My Profile</h2>
+                </div>
+
+                <div class="columns-2">
+                    <div class="section">
+                        <h3>Personal Information</h3>
+                        <form id="techProfileForm">
+                            <div class="form-group">
+                                <label for="profile-name">Full Name</label>
+                                <input type="text" id="profile-name" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-email">Email</label>
+                                <input type="email" id="profile-email" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-phone">Phone</label>
+                                <input type="tel" id="profile-phone" class="form-control">
+                            </div>
+                            <div class="form-group">
+                                <label for="profile-specialty">Specialty</label>
+                                <input type="text" id="profile-specialty" class="form-control" readonly>
+                            </div>
+                            <button type="submit" class="btn-primary">Update Profile</button>
+                        </form>
+                    </div>
+
+                    <div class="section">
+                        <h3>Change Password</h3>
+                        <form id="techPasswordForm">
+                            <div class="form-group">
+                                <label for="tech-current-password">Current Password</label>
+                                <input type="password" id="tech-current-password" class="form-control" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="tech-new-password">New Password</label>
+                                <input type="password" id="tech-new-password" class="form-control" required minlength="6">
+                            </div>
+                            <div class="form-group">
+                                <label for="tech-confirm-password">Confirm New Password</label>
+                                <input type="password" id="tech-confirm-password" class="form-control" required>
+                            </div>
+                            <button type="submit" class="btn-primary">Change Password</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="technician-script.js"></script>
+</body>
+
+</html>

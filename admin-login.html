@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - La Chiq Spa | Staff Access</title>
+    <meta name="description" content="Admin login for La Chiq Spa staff to access the management dashboard.">
+    <link rel="stylesheet" href="login.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <!-- Header & Navigation -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-container">
+                <div class="logo">
+                    <a href="index.html" style="text-decoration: none; color: inherit;">
+                        <i class="fas fa-spa"></i>
+                        <span>La Chiq Spa</span>
+                    </a>
+                </div>
+
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="services.html" class="nav-link">Services</a></li>
+                    <li class="nav-item"><a href="products.html" class="nav-link">Products</a></li>
+                    <li class="nav-item"><a href="index.html#about" class="nav-link">About</a></li>
+                    <li class="nav-item"><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+                    <li class="nav-item">
+                        <a href="booking.html" class="nav-link btn-book">Book Now</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="login.html" class="nav-link btn-login">
+                            <i class="fas fa-user"></i> Client Login
+                        </a>
+                    </li>
+                </ul>
+
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Admin Login Hero -->
+    <section class="auth-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Admin Access</h1>
+                <p>Staff login to access the management dashboard and appointment system</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admin Login Section -->
+    <section class="auth-section">
+        <div class="container">
+            <div class="auth-container">
+                <div class="admin-badge">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Staff Portal</span>
+                </div>
+
+                <form id="adminLoginForm" class="form">
+                    <div class="form-group">
+                        <label for="admin-email">Staff Email</label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-envelope"></i>
+                            <input type="email" id="admin-email" name="email" required placeholder="staff@La Chiqspa.com">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="admin-password">Password</label>
+                        <div class="input-with-icon">
+                            <i class="fas fa-lock"></i>
+                            <input type="password" id="admin-password" name="password" required placeholder="Enter your password">
+                            <button type="button" class="toggle-password" id="toggleAdminPassword">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="admin-remember" name="remember">
+                            <span class="checkmark"></span>
+                            Remember this device
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-auth">
+                        <i class="fas fa-sign-in-alt"></i> Access Dashboard
+                    </button>
+
+                    <div class="client-login-link">
+                        <p>Are you a client? <a href="login.html">Click here to access client login</a></p>
+                    </div>
+                </form>
+
+                <div class="security-notice">
+                    <div class="security-icon">
+                        <i class="fas fa-exclamation-triangle"></i>
+                    </div>
+                    <p>This portal is for authorized staff only. Unauthorized access is prohibited.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="admin-login.js"></script>
+</body>
+
+</html>
